@@ -1,12 +1,15 @@
 {
-  "versionCode": 365,
-  "versionName": "2.52.2",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.2.apk",
-  "notes": "Bản 2.52.2",
-  "size": 7773630,
-  "sha256": "d4b1408db1f927ff7c913dc413c4a0b6e118c98a17bca208c57f0ba1864ea5db",
+  "versionCode": 372,
+  "versionName": "2.52.9",
+  "apkUrl": "http://192.168.10.126:8899/minh-quang-tv-2.52.9.apk",
+  "notes": "2.52.9: sắp xếp kênh hoàn chỉnh, voice ổn định, hết nháy đen HDMI, logo/banner mới",
+  "size": 7774170,
+  "sha256": "efde0ac522d655af72c4ee03a3c36aacb7d0a4e4a8088d6ad86340f807c1163b",
   "changelog": [
-    "Bản 2.52.2"
+    "Hết nháy đen HDMI khi rời Player/Cài đặt về Home — nguyên nhân gốc: box Amlogic tự đổi HDMI 1080p50 ↔ 1080p60 theo frame rate video; mỗi lần đổi, TV mất tín hiệu ~0,5–1 giây. Đã tắt HDMI self-adaption (settings put system key_hdmi_selfadaption 0 + reboot) → display giữ 1080p60 cả khi phát kênh 50Hz và khi về Home (kiểm chứng bằng /sys/class/display/mode + dmesg).",
+    "Giữ các lớp bảo vệ phía app: giữ khung hình cuối khi rời trình phát, tắt animation chuyển cảnh activity, nền cửa sổ Home là hình nền hiện tại.",
+    "Ghi nhận điều tra voice: mic chuột bay USB chỉ 8 kHz; kernel báo Not enough bandwidth… cho interface thu; dữ liệu Google TV cho thấy các lỗi HBO→SBO, AXN→AXL/AFF, “kênh”→“kinh” — đã bổ sung alias/khớp chịu lỗi, không đẩy sang YouTube khi câu lệnh giống tên kênh.",
+    "Phiên bản 2.52.9 (372) — tag v2.52.9-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
