@@ -1,10 +1,10 @@
 {
   "versionCode": 372,
   "versionName": "2.52.9",
-  "apkUrl": "http://192.168.10.126:8899/minh-quang-tv-2.52.9.apk",
-  "notes": "2.52.9: sắp xếp kênh hoàn chỉnh, voice ổn định, hết nháy đen HDMI, logo/banner mới",
-  "size": 7774170,
-  "sha256": "efde0ac522d655af72c4ee03a3c36aacb7d0a4e4a8088d6ad86340f807c1163b",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.9.apk",
+  "notes": "Bản 2.52.9",
+  "size": 7774176,
+  "sha256": "24df9cf725c62be7c10dd631919061a7e5c40f33dc9f19708e5746087ffd3673",
   "changelog": [
     "Hết nháy đen HDMI khi rời Player/Cài đặt về Home — nguyên nhân gốc: box Amlogic tự đổi HDMI 1080p50 ↔ 1080p60 theo frame rate video; mỗi lần đổi, TV mất tín hiệu ~0,5–1 giây. Đã tắt HDMI self-adaption (settings put system key_hdmi_selfadaption 0 + reboot) → display giữ 1080p60 cả khi phát kênh 50Hz và khi về Home (kiểm chứng bằng /sys/class/display/mode + dmesg).",
     "Giữ các lớp bảo vệ phía app: giữ khung hình cuối khi rời trình phát, tắt animation chuyển cảnh activity, nền cửa sổ Home là hình nền hiện tại.",
