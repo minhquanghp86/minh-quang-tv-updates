@@ -4,7 +4,7 @@
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.10.apk",
   "notes": "Bản 2.52.10",
   "size": 7774327,
-  "sha256": "b8730bff1be7cc7db7b6a735416eded95ee0732e78df302754a6908d179eb374",
+  "sha256": "7d6f13f2eb30acb1f2dab28b904c626b4abba522cd0853b576d9d2f7ddde884a",
   "changelog": [
     "Sửa lỗi menu nhấn giữ kênh bằng remote: giữ OK để mở menu làm các sự kiện OK lặp tự chọn mục đầu “Di chuyển kênh” → chỉ còn chế độ ◀ ▶, mất mục “Nhập số vị trí”. Nay app bỏ qua phím OK đang giữ cho tới khi nhả, menu giữ nguyên và chọn được “Nhập số vị trí”.",
     "Thêm dòng hướng dẫn ngay trong menu: “▲ ▼ chọn · OK xác nhận · Back đóng”.",
