@@ -1,10 +1,10 @@
 {
   "versionCode": 374,
   "versionName": "2.52.11",
-  "apkUrl": "http://192.168.10.126:8899/minh-quang-tv-2.52.11.apk",
-  "notes": "2.52.11: sắp xếp/ẩn/thêm-bớt hàng ứng dụng, menu D-pad",
-  "size": 7776097,
-  "sha256": "04158726769888d6b398dd5b087bd80ac090abfbf2897132ded86c6badeef7cc",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.11.apk",
+  "notes": "Bản 2.52.11",
+  "size": 7776102,
+  "sha256": "0ac626de4c19bf525576adad0839c868c39ea4409cc3bfc42ad78138a1ab15a8",
   "changelog": [
     "Sắp xếp hàng ứng dụng: nhấn giữ app ở hàng thứ 2 → menu nổi D-pad: ⬆ Đưa lên đầu · ◀/▶ Di chuyển · 🚫 Ẩn khỏi màn hình chính · ➕ Thêm / bớt ứng dụng…",
     "Thêm/bớt ứng dụng: màn chọn app dạng overlay trong Activity (không dùng AlertDialog hệ thống), điều hướng ▲▼, OK bật/tắt, Chọn tất cả / Bỏ chọn tất cả, Lưu / Hủy; danh sách tự cuộn theo dòng đang chọn.",
