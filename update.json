@@ -1,14 +1,16 @@
 {
-  "versionCode": 373,
-  "versionName": "2.52.10",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.10.apk",
-  "notes": "Bản 2.52.10",
-  "size": 7774327,
-  "sha256": "7d6f13f2eb30acb1f2dab28b904c626b4abba522cd0853b576d9d2f7ddde884a",
+  "versionCode": 374,
+  "versionName": "2.52.11",
+  "apkUrl": "http://192.168.10.126:8899/minh-quang-tv-2.52.11.apk",
+  "notes": "2.52.11: sắp xếp/ẩn/thêm-bớt hàng ứng dụng, menu D-pad",
+  "size": 7776097,
+  "sha256": "04158726769888d6b398dd5b087bd80ac090abfbf2897132ded86c6badeef7cc",
   "changelog": [
-    "Sửa lỗi menu nhấn giữ kênh bằng remote: giữ OK để mở menu làm các sự kiện OK lặp tự chọn mục đầu “Di chuyển kênh” → chỉ còn chế độ ◀ ▶, mất mục “Nhập số vị trí”. Nay app bỏ qua phím OK đang giữ cho tới khi nhả, menu giữ nguyên và chọn được “Nhập số vị trí”.",
-    "Thêm dòng hướng dẫn ngay trong menu: “▲ ▼ chọn · OK xác nhận · Back đóng”.",
-    "Phiên bản 2.52.10 (373) — tag v2.52.10-stable."
+    "Sắp xếp hàng ứng dụng: nhấn giữ app ở hàng thứ 2 → menu nổi D-pad: ⬆ Đưa lên đầu · ◀/▶ Di chuyển · 🚫 Ẩn khỏi màn hình chính · ➕ Thêm / bớt ứng dụng…",
+    "Thêm/bớt ứng dụng: màn chọn app dạng overlay trong Activity (không dùng AlertDialog hệ thống), điều hướng ▲▼, OK bật/tắt, Chọn tất cả / Bỏ chọn tất cả, Lưu / Hủy; danh sách tự cuộn theo dòng đang chọn.",
+    "Sửa lỗi hàng app không đổi: xoá appsCache sau mỗi thao tác thứ tự/ẩn/thêm-bớt → hàng ứng dụng cập nhật ngay (trước đây dùng cache cũ nên nhìn như không có tác dụng).",
+    "Giữ nguyên các sửa đổi trước: menu kênh + giữ OK, voice, hết nháy đen HDMI, logo/banner.",
+    "Phiên bản 2.52.11 (374) — tag v2.52.11-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
