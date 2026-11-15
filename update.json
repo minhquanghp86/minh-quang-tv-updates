@@ -1,15 +1,14 @@
 {
-  "versionCode": 372,
-  "versionName": "2.52.9",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.9.apk",
-  "notes": "Bản 2.52.9",
-  "size": 7774176,
-  "sha256": "5bb645f8028d9a40ca47ea31e7105efec30b5bca5679cf081819cc3e22b465da",
+  "versionCode": 373,
+  "versionName": "2.52.10",
+  "apkUrl": "http://192.168.10.126:8899/minh-quang-tv-2.52.10.apk",
+  "notes": "2.52.10: sửa menu giữ OK trên remote (giữ mục Nhập số vị trí), thêm hướng dẫn menu",
+  "size": 7774332,
+  "sha256": "c3eb2c0f71748b306da926c60f32cfad2cbd982144856822720d5b427fa87795",
   "changelog": [
-    "Hết nháy đen HDMI khi rời Player/Cài đặt về Home — nguyên nhân gốc: box Amlogic tự đổi HDMI 1080p50 ↔ 1080p60 theo frame rate video; mỗi lần đổi, TV mất tín hiệu ~0,5–1 giây. Đã tắt HDMI self-adaption (settings put system key_hdmi_selfadaption 0 + reboot) → display giữ 1080p60 cả khi phát kênh 50Hz và khi về Home (kiểm chứng bằng /sys/class/display/mode + dmesg).",
-    "Giữ các lớp bảo vệ phía app: giữ khung hình cuối khi rời trình phát, tắt animation chuyển cảnh activity, nền cửa sổ Home là hình nền hiện tại.",
-    "Ghi nhận điều tra voice: mic chuột bay USB chỉ 8 kHz; kernel báo Not enough bandwidth… cho interface thu; dữ liệu Google TV cho thấy các lỗi HBO→SBO, AXN→AXL/AFF, “kênh”→“kinh” — đã bổ sung alias/khớp chịu lỗi, không đẩy sang YouTube khi câu lệnh giống tên kênh.",
-    "Phiên bản 2.52.9 (372) — tag v2.52.9-stable."
+    "Sửa lỗi menu nhấn giữ kênh bằng remote: giữ OK để mở menu làm các sự kiện OK lặp tự chọn mục đầu “Di chuyển kênh” → chỉ còn chế độ ◀ ▶, mất mục “Nhập số vị trí”. Nay app bỏ qua phím OK đang giữ cho tới khi nhả, menu giữ nguyên và chọn được “Nhập số vị trí”.",
+    "Thêm dòng hướng dẫn ngay trong menu: “▲ ▼ chọn · OK xác nhận · Back đóng”.",
+    "Phiên bản 2.52.10 (373) — tag v2.52.10-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
