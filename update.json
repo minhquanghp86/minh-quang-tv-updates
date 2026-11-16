@@ -1,10 +1,10 @@
 {
   "versionCode": 375,
   "versionName": "2.52.12",
-  "apkUrl": "http://192.168.10.126:8899/minh-quang-tv-2.52.12.apk",
-  "notes": "2.52.12: thêm danh sách mặc định Bóng đá (thtt.pages.dev), lọc placeholder",
-  "size": 7776323,
-  "sha256": "f4dc0e7beb085a46440789c0abc1ce03cc9a7269bf8229022498fb63805e0a2f",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.12.apk",
+  "notes": "Bản 2.52.12",
+  "size": 7776320,
+  "sha256": "5b981bc4740bf2dad74e788e3ab6e8aebaee818866371d9f9c3f1eeb5cc77098",
   "changelog": [
     "Thêm danh sách mặc định “Bóng đá”: https://thtt.pages.dev/tttt.m3u (bật sẵn, dựng sẵn/locked như Danh sách 1/2/Dự phòng; ẩn URL, không sửa/xoá). Migration builtinV8 tự thêm vào bản cài cũ (chèn trước “Dự phòng”), không tạo trùng nếu đã có URL.",
     "Parser bỏ mục giữ chỗ no-signal ở đầu playlist; khử trùng URL → 195 kênh (277 mục, 14 nhóm bóng đá: Vua Sân Cỏ TV, Xôi Lạc Z TV, S8 TV, Cola TV…). Đã kiểm chứng nguồn tải được trên box, tổng danh sách ~704 kênh.",
