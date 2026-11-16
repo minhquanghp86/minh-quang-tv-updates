@@ -1,16 +1,15 @@
 {
-  "versionCode": 374,
-  "versionName": "2.52.11",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.11.apk",
-  "notes": "Bản 2.52.11",
-  "size": 7776102,
-  "sha256": "9cdc0b69655e669ca3375c2077c6ef9ac7d0d148152d6f66fb3bf2467d84dced",
+  "versionCode": 375,
+  "versionName": "2.52.12",
+  "apkUrl": "http://192.168.10.126:8899/minh-quang-tv-2.52.12.apk",
+  "notes": "2.52.12: thêm danh sách mặc định Bóng đá (thtt.pages.dev), lọc placeholder",
+  "size": 7776323,
+  "sha256": "f4dc0e7beb085a46440789c0abc1ce03cc9a7269bf8229022498fb63805e0a2f",
   "changelog": [
-    "Sắp xếp hàng ứng dụng: nhấn giữ app ở hàng thứ 2 → menu nổi D-pad: ⬆ Đưa lên đầu · ◀/▶ Di chuyển · 🚫 Ẩn khỏi màn hình chính · ➕ Thêm / bớt ứng dụng…",
-    "Thêm/bớt ứng dụng: màn chọn app dạng overlay trong Activity (không dùng AlertDialog hệ thống), điều hướng ▲▼, OK bật/tắt, Chọn tất cả / Bỏ chọn tất cả, Lưu / Hủy; danh sách tự cuộn theo dòng đang chọn.",
-    "Sửa lỗi hàng app không đổi: xoá appsCache sau mỗi thao tác thứ tự/ẩn/thêm-bớt → hàng ứng dụng cập nhật ngay (trước đây dùng cache cũ nên nhìn như không có tác dụng).",
-    "Giữ nguyên các sửa đổi trước: menu kênh + giữ OK, voice, hết nháy đen HDMI, logo/banner.",
-    "Phiên bản 2.52.11 (374) — tag v2.52.11-stable."
+    "Thêm danh sách mặc định “Bóng đá”: https://thtt.pages.dev/tttt.m3u (bật sẵn, dựng sẵn/locked như Danh sách 1/2/Dự phòng; ẩn URL, không sửa/xoá). Migration builtinV8 tự thêm vào bản cài cũ (chèn trước “Dự phòng”), không tạo trùng nếu đã có URL.",
+    "Parser bỏ mục giữ chỗ no-signal ở đầu playlist; khử trùng URL → 195 kênh (277 mục, 14 nhóm bóng đá: Vua Sân Cỏ TV, Xôi Lạc Z TV, S8 TV, Cola TV…). Đã kiểm chứng nguồn tải được trên box, tổng danh sách ~704 kênh.",
+    "Giữ nguyên các sửa đổi trước (sắp xếp kênh/app, voice, HDMI, logo).",
+    "Phiên bản 2.52.12 (375) — tag v2.52.12-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
