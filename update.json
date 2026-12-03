@@ -1,18 +1,16 @@
 {
-  "versionCode": 376,
-  "versionName": "2.52.13",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.13.apk",
-  "notes": "Bản 2.52.13",
-  "size": 7778481,
-  "sha256": "be770252da93f376e82a302c85eeb0c005c2f7dfea3939dc48cc5504cea3468e",
+  "versionCode": 377,
+  "versionName": "2.52.14",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.14.apk",
+  "notes": "Bản 2.52.14",
+  "size": 7780008,
+  "sha256": "97145caa8233a55b48fe92ed107e98cb8852b8dc72feba6fd699da4f64331565",
   "changelog": [
-    "Sửa cập nhật trên TV Xiaomi: nhận diện Xiaomi/Redmi/Poco/MiTV → cài thẳng bằng trình cài đặt của hãng (ACTION_VIEW + FileProvider) thay vì PackageInstaller session (ROM Xiaomi thiếu activity CONFIRM_INSTALL làm treo bước xác nhận). Máy khác vẫn dùng session; nếu session lỗi/không xác nhận được thì tự chuyển sang ACTION_VIEW một lần. Receiver không còn crash khi không mở được màn xác nhận; huỷ cài được xử lý riêng.",
-    "Cấp quyền cài đặt: thử lần lượt quyền riêng cho app → quyền chung → Bảo mật → thông tin ứng dụng → Cài đặt, phù hợp TV thiếu màn hình chuẩn.",
-    "Xác minh chữ ký APK bằng GET_SIGNING_CERTIFICATES trên Android 9+ (an toàn với APK chỉ ký v2/v3 trên TV mới).",
-    "Mở Trợ năng trên TV hãng: helper mới thử chi tiết dịch vụ MQTV → danh sách Trợ năng → settings Android TV/Google TV → popup Cài đặt Xiaomi (com.xiaomi.intent.action.show.globalsetting) → thông tin ứng dụng; nếu ROM ẩn hoàn toàn thì hiện hướng dẫn ADB. Nút Trợ năng trong Cài đặt app hết im lặng.",
-    "Thông báo cập nhật: xin POST_NOTIFICATIONS trước khi kiểm tra/tải trên TV Android 13+; thêm nhãn riêng cho dịch vụ Trợ năng.",
-    "Đã build và cài đè kiểm chứng trên box TX5 (Android 6.0.1): phát kênh bình thường, không crash.",
-    "Phiên bản 2.52.13 (376) — tag v2.52.13-stable."
+    "Sửa đặt MINH QUANG TV làm màn hình chính: isHome() kiểm tra Home thực tế bằng resolveActivity(MAIN/HOME) thay vì chỉ RoleManager (Xiaomi có thể giữ role nhưng Home vẫn là PatchWall). Sau khi xin role, app chờ ngắn rồi kiểm tra lại; nếu vẫn là launcher khác thì báo đúng và mở hướng dẫn, không báo thành công giả.",
+    "Mở màn chọn Home đa đường: popup Cài đặt Xiaomi → ACTION_HOME_SETTINGS → ACTION_MANAGE_DEFAULT_APPS_SETTINGS (API 31+) → activity settings Android TV/Google TV → thông tin app → Cài đặt.",
+    "Hướng dẫn ADB an toàn: hiện Home hiện tại + lệnh cmd package set-home-activity / cmd role add-role-holder / gỡ về launcher gốc; cảnh báo không tắt com.mitv.tvhome trên Xiaomi (dễ màn hình đen).",
+    "Đã build và cài đè box TX5 (Android 6.0.1): chạy bình thường, không crash.",
+    "Phiên bản 2.52.14 (377) — tag v2.52.14-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
