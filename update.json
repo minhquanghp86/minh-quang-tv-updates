@@ -4,7 +4,7 @@
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.13.apk",
   "notes": "Bản 2.52.13",
   "size": 7778481,
-  "sha256": "0906001a2323896b63e5841fb049aba5f9eecb70f7a510ec1f9e0ea4202c9855",
+  "sha256": "be770252da93f376e82a302c85eeb0c005c2f7dfea3939dc48cc5504cea3468e",
   "changelog": [
     "Sửa cập nhật trên TV Xiaomi: nhận diện Xiaomi/Redmi/Poco/MiTV → cài thẳng bằng trình cài đặt của hãng (ACTION_VIEW + FileProvider) thay vì PackageInstaller session (ROM Xiaomi thiếu activity CONFIRM_INSTALL làm treo bước xác nhận). Máy khác vẫn dùng session; nếu session lỗi/không xác nhận được thì tự chuyển sang ACTION_VIEW một lần. Receiver không còn crash khi không mở được màn xác nhận; huỷ cài được xử lý riêng.",
     "Cấp quyền cài đặt: thử lần lượt quyền riêng cho app → quyền chung → Bảo mật → thông tin ứng dụng → Cài đặt, phù hợp TV thiếu màn hình chuẩn.",
