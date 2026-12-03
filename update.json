@@ -4,7 +4,7 @@
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.14.apk",
   "notes": "Bản 2.52.14",
   "size": 7780008,
-  "sha256": "97145caa8233a55b48fe92ed107e98cb8852b8dc72feba6fd699da4f64331565",
+  "sha256": "ae8b554abc1da77fb1d9103bcf47695369c9a3bbf9f462f635ffeef74011a510",
   "changelog": [
     "Sửa đặt MINH QUANG TV làm màn hình chính: isHome() kiểm tra Home thực tế bằng resolveActivity(MAIN/HOME) thay vì chỉ RoleManager (Xiaomi có thể giữ role nhưng Home vẫn là PatchWall). Sau khi xin role, app chờ ngắn rồi kiểm tra lại; nếu vẫn là launcher khác thì báo đúng và mở hướng dẫn, không báo thành công giả.",
     "Mở màn chọn Home đa đường: popup Cài đặt Xiaomi → ACTION_HOME_SETTINGS → ACTION_MANAGE_DEFAULT_APPS_SETTINGS (API 31+) → activity settings Android TV/Google TV → thông tin app → Cài đặt.",
