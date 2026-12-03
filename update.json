@@ -1,15 +1,18 @@
 {
-  "versionCode": 375,
-  "versionName": "2.52.12",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.12.apk",
-  "notes": "Bản 2.52.12",
-  "size": 7776328,
-  "sha256": "ccd9d07739148def9765cfb8aa2adf836a1ec9c8872ad138b66b537e33179f6a",
+  "versionCode": 376,
+  "versionName": "2.52.13",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.13.apk",
+  "notes": "Bản 2.52.13",
+  "size": 7778481,
+  "sha256": "0906001a2323896b63e5841fb049aba5f9eecb70f7a510ec1f9e0ea4202c9855",
   "changelog": [
-    "Thêm danh sách mặc định “Bóng đá”: https://thtt.pages.dev/tttt.m3u (bật sẵn, dựng sẵn/locked như Danh sách 1/2/Dự phòng; ẩn URL, không sửa/xoá). Migration builtinV8 tự thêm vào bản cài cũ (chèn trước “Dự phòng”), không tạo trùng nếu đã có URL.",
-    "Parser bỏ mục giữ chỗ no-signal ở đầu playlist; khử trùng URL → 195 kênh (277 mục, 14 nhóm bóng đá: Vua Sân Cỏ TV, Xôi Lạc Z TV, S8 TV, Cola TV…). Đã kiểm chứng nguồn tải được trên box, tổng danh sách ~704 kênh.",
-    "Giữ nguyên các sửa đổi trước (sắp xếp kênh/app, voice, HDMI, logo).",
-    "Phiên bản 2.52.12 (375) — tag v2.52.12-stable."
+    "Sửa cập nhật trên TV Xiaomi: nhận diện Xiaomi/Redmi/Poco/MiTV → cài thẳng bằng trình cài đặt của hãng (ACTION_VIEW + FileProvider) thay vì PackageInstaller session (ROM Xiaomi thiếu activity CONFIRM_INSTALL làm treo bước xác nhận). Máy khác vẫn dùng session; nếu session lỗi/không xác nhận được thì tự chuyển sang ACTION_VIEW một lần. Receiver không còn crash khi không mở được màn xác nhận; huỷ cài được xử lý riêng.",
+    "Cấp quyền cài đặt: thử lần lượt quyền riêng cho app → quyền chung → Bảo mật → thông tin ứng dụng → Cài đặt, phù hợp TV thiếu màn hình chuẩn.",
+    "Xác minh chữ ký APK bằng GET_SIGNING_CERTIFICATES trên Android 9+ (an toàn với APK chỉ ký v2/v3 trên TV mới).",
+    "Mở Trợ năng trên TV hãng: helper mới thử chi tiết dịch vụ MQTV → danh sách Trợ năng → settings Android TV/Google TV → popup Cài đặt Xiaomi (com.xiaomi.intent.action.show.globalsetting) → thông tin ứng dụng; nếu ROM ẩn hoàn toàn thì hiện hướng dẫn ADB. Nút Trợ năng trong Cài đặt app hết im lặng.",
+    "Thông báo cập nhật: xin POST_NOTIFICATIONS trước khi kiểm tra/tải trên TV Android 13+; thêm nhãn riêng cho dịch vụ Trợ năng.",
+    "Đã build và cài đè kiểm chứng trên box TX5 (Android 6.0.1): phát kênh bình thường, không crash.",
+    "Phiên bản 2.52.13 (376) — tag v2.52.13-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
