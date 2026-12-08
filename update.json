@@ -1,18 +1,17 @@
 {
-  "versionCode": 378,
-  "versionName": "2.52.15",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.15.apk",
-  "notes": "Bản 2.52.15",
-  "size": 7783713,
-  "sha256": "75c69df1b8ea9d789c95de76c1e5aa33d5fd310699a77f83b445ecf43f7c5451",
+  "versionCode": 379,
+  "versionName": "2.52.16",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.16.apk",
+  "notes": "Bản 2.52.16",
+  "size": 7784090,
+  "sha256": "2f63d065c5da5007caa05de87f0b9449efce0e3c6fae65cbd249171efa7a321f",
   "changelog": [
-    "Sửa màn Google hiện 2 hàng YouTube + SmartTube: đọc đúng câu người dùng nói từ tiêu đề “Kết quả tìm kiếm về/cho …” (và “Search results for …”), đọc tới 40 dòng text + contentDescription, bỏ qua tiêu đề hàng ứng dụng khi có câu thật; không còn mở nhầm SmartTube trang chính.",
-    "Tự nhận diện cầu SmartTube: hỗ trợ Amazon bridge (com.amazon.firetv.youtube) và ATV bridge (com.google.android.youtube.tv), loại YouTube gốc bằng kích thước APK; thử ACTION_VIEW trang kết quả → ACTION_SEARCH → SmartTube trực tiếp.",
-    "Chống 2 hàng nằm lại: sau khi mở, kiểm tra cửa sổ đang hiện; nếu Google (katniss) vẫn ở trước thì đóng và thử cách kế tiếp. Index kênh chưa sẵn sàng thì chờ 1,5 s rồi mở SmartTube thay vì bỏ qua.",
-    "Không bấm ô tìm kiếm khi SmartTube đã ở trang kết quả (tránh bàn phím đè kết quả).",
-    "Nhắc bật lại Trợ năng một lần mỗi phiên bản khi mở trình phát (ROM box xoá cấu hình sau mỗi lần cài đè). Cài đặt → Giọng nói hiện thêm phiên bản SmartTube/cầu.",
-    "Đã build thành công; chưa test được trên box vì box offline — xem docs/BAN-GIAO-2026-12-03-giong-noi-smarttube.md.",
-    "Phiên bản 2.52.15 (378)."
+    "Sửa “karaoke” bị trình phát MQTV đè: câu có karaoke được nhường hoàn toàn cho MQ Jukebox (chỉ khi app này có trên máy) — MQTV không đóng màn Google, không mở SmartTube, không khớp kênh.",
+    "Không kéo trình phát về / không phát tiếp khi đã nhường app khác: endSession() kiểm tra app đang mở và cờ deferToOtherApp; chỉ bringToFront khi cửa sổ trước là Home/launcher/MQTV.",
+    "maybeSearchBeforeIndex() cũng nhường câu karaoke (tránh mở SmartTube khi index kênh chưa sẵn sàng).",
+    "Máy không cài MQ Jukebox vẫn giữ hành vi cũ: câu không khớp → tìm SmartTube.",
+    "Kiểm chứng trên box TX5 (Android 6.0.1, IP 192.168.10.218): đang phát kênh + “karaoke bolero” → focus KaraokeActivity ổn định, MQTV log bỏ qua câu karaoke; “nhac thieu nhi” → SmartTube results; “vtv1” → phát VTV1; 0 FATAL.",
+    "Phiên bản 2.52.16 (379)."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
