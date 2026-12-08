@@ -1,17 +1,18 @@
 {
-  "versionCode": 379,
-  "versionName": "2.52.16",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.16.apk",
-  "notes": "Bản 2.52.16",
-  "size": 7784090,
-  "sha256": "43e18db693083d3cf98e9b8187ba7454a5894e7756a0f66ce59c38ffa38bc122",
+  "versionCode": 380,
+  "versionName": "2.52.17",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.17.apk",
+  "notes": "Bản 2.52.17",
+  "size": 7786082,
+  "sha256": "e71662e7d8c41c6cd25c074afc776f35f36ebb879fb84f7c5246a9df89c17189",
   "changelog": [
-    "Sửa “karaoke” bị trình phát MQTV đè: câu có karaoke được nhường hoàn toàn cho MQ Jukebox (chỉ khi app này có trên máy) — MQTV không đóng màn Google, không mở SmartTube, không khớp kênh.",
-    "Không kéo trình phát về / không phát tiếp khi đã nhường app khác: endSession() kiểm tra app đang mở và cờ deferToOtherApp; chỉ bringToFront khi cửa sổ trước là Home/launcher/MQTV.",
-    "maybeSearchBeforeIndex() cũng nhường câu karaoke (tránh mở SmartTube khi index kênh chưa sẵn sàng).",
-    "Máy không cài MQ Jukebox vẫn giữ hành vi cũ: câu không khớp → tìm SmartTube.",
-    "Kiểm chứng trên box TX5 (Android 6.0.1, IP 192.168.10.218): đang phát kênh + “karaoke bolero” → focus KaraokeActivity ổn định, MQTV log bỏ qua câu karaoke; “nhac thieu nhi” → SmartTube results; “vtv1” → phát VTV1; 0 FATAL.",
-    "Phiên bản 2.52.16 (379)."
+    "Sửa lỗi voice sau mỗi lần cập nhật trên TX5/Android 6: hệ thống giữ dịch vụ trong danh sách Trợ năng nhưng không bind lại (hoặc bind vào kết nối cũ) → voice im lặng dù Cài đặt vẫn hiện “đang bật”.",
+    "Tự tắt/bật lại accessibility_enabled (đúng thao tác người dùng vẫn làm tay) ở lần mở app đầu tiên sau khi lastUpdateTime đổi; kiểm tra CONNECTED sau ~1,8 s, chống chạy trùng, rate-limit 5 phút, không tự bật nếu người dùng đã tắt.",
+    "Khi trạng thái là ENABLED_NOT_CONNECTED, Player/Home/Cài đặt tự sửa trước rồi mới nhắc; không hiện hộp thoại sai trong lúc rebind.",
+    "Chỉ chạy khi có WRITE_SECURE_SETTINGS (TX5 đã cấp granted=true); máy khác giữ hướng dẫn bật tay.",
+    "Chẩn đoán ADB: am start -n vmt.tv.iptv/.MainActivity --ez repairA11y true.",
+    "Kiểm chứng TX5: cài đè → log a11y repair … kết nối lại=OK; “vtv1” phát 403 ms; “karaoke bolero” mở MQ Jukebox; mở lại app không sửa lặp; 0 FATAL.",
+    "Phiên bản 2.52.17 (380)."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
