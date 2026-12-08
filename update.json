@@ -4,7 +4,7 @@
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.15.apk",
   "notes": "Bản 2.52.15",
   "size": 7783713,
-  "sha256": "ba8d2e6f8048dad5ef5f6a209a30e258c127fcfb2d46b12bd4a72f3b20fbc763",
+  "sha256": "75c69df1b8ea9d789c95de76c1e5aa33d5fd310699a77f83b445ecf43f7c5451",
   "changelog": [
     "Sửa màn Google hiện 2 hàng YouTube + SmartTube: đọc đúng câu người dùng nói từ tiêu đề “Kết quả tìm kiếm về/cho …” (và “Search results for …”), đọc tới 40 dòng text + contentDescription, bỏ qua tiêu đề hàng ứng dụng khi có câu thật; không còn mở nhầm SmartTube trang chính.",
     "Tự nhận diện cầu SmartTube: hỗ trợ Amazon bridge (com.amazon.firetv.youtube) và ATV bridge (com.google.android.youtube.tv), loại YouTube gốc bằng kích thước APK; thử ACTION_VIEW trang kết quả → ACTION_SEARCH → SmartTube trực tiếp.",
