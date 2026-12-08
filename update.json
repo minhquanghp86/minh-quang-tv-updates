@@ -1,16 +1,18 @@
 {
-  "versionCode": 377,
-  "versionName": "2.52.14",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.14.apk",
-  "notes": "Bản 2.52.14",
-  "size": 7780008,
-  "sha256": "ae8b554abc1da77fb1d9103bcf47695369c9a3bbf9f462f635ffeef74011a510",
+  "versionCode": 378,
+  "versionName": "2.52.15",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.15.apk",
+  "notes": "Bản 2.52.15",
+  "size": 7783713,
+  "sha256": "ba8d2e6f8048dad5ef5f6a209a30e258c127fcfb2d46b12bd4a72f3b20fbc763",
   "changelog": [
-    "Sửa đặt MINH QUANG TV làm màn hình chính: isHome() kiểm tra Home thực tế bằng resolveActivity(MAIN/HOME) thay vì chỉ RoleManager (Xiaomi có thể giữ role nhưng Home vẫn là PatchWall). Sau khi xin role, app chờ ngắn rồi kiểm tra lại; nếu vẫn là launcher khác thì báo đúng và mở hướng dẫn, không báo thành công giả.",
-    "Mở màn chọn Home đa đường: popup Cài đặt Xiaomi → ACTION_HOME_SETTINGS → ACTION_MANAGE_DEFAULT_APPS_SETTINGS (API 31+) → activity settings Android TV/Google TV → thông tin app → Cài đặt.",
-    "Hướng dẫn ADB an toàn: hiện Home hiện tại + lệnh cmd package set-home-activity / cmd role add-role-holder / gỡ về launcher gốc; cảnh báo không tắt com.mitv.tvhome trên Xiaomi (dễ màn hình đen).",
-    "Đã build và cài đè box TX5 (Android 6.0.1): chạy bình thường, không crash.",
-    "Phiên bản 2.52.14 (377) — tag v2.52.14-stable."
+    "Sửa màn Google hiện 2 hàng YouTube + SmartTube: đọc đúng câu người dùng nói từ tiêu đề “Kết quả tìm kiếm về/cho …” (và “Search results for …”), đọc tới 40 dòng text + contentDescription, bỏ qua tiêu đề hàng ứng dụng khi có câu thật; không còn mở nhầm SmartTube trang chính.",
+    "Tự nhận diện cầu SmartTube: hỗ trợ Amazon bridge (com.amazon.firetv.youtube) và ATV bridge (com.google.android.youtube.tv), loại YouTube gốc bằng kích thước APK; thử ACTION_VIEW trang kết quả → ACTION_SEARCH → SmartTube trực tiếp.",
+    "Chống 2 hàng nằm lại: sau khi mở, kiểm tra cửa sổ đang hiện; nếu Google (katniss) vẫn ở trước thì đóng và thử cách kế tiếp. Index kênh chưa sẵn sàng thì chờ 1,5 s rồi mở SmartTube thay vì bỏ qua.",
+    "Không bấm ô tìm kiếm khi SmartTube đã ở trang kết quả (tránh bàn phím đè kết quả).",
+    "Nhắc bật lại Trợ năng một lần mỗi phiên bản khi mở trình phát (ROM box xoá cấu hình sau mỗi lần cài đè). Cài đặt → Giọng nói hiện thêm phiên bản SmartTube/cầu.",
+    "Đã build thành công; chưa test được trên box vì box offline — xem docs/BAN-GIAO-2026-12-03-giong-noi-smarttube.md.",
+    "Phiên bản 2.52.15 (378)."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
