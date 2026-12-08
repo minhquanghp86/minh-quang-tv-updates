@@ -4,7 +4,7 @@
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.16.apk",
   "notes": "Bản 2.52.16",
   "size": 7784090,
-  "sha256": "2f63d065c5da5007caa05de87f0b9449efce0e3c6fae65cbd249171efa7a321f",
+  "sha256": "43e18db693083d3cf98e9b8187ba7454a5894e7756a0f66ce59c38ffa38bc122",
   "changelog": [
     "Sửa “karaoke” bị trình phát MQTV đè: câu có karaoke được nhường hoàn toàn cho MQ Jukebox (chỉ khi app này có trên máy) — MQTV không đóng màn Google, không mở SmartTube, không khớp kênh.",
     "Không kéo trình phát về / không phát tiếp khi đã nhường app khác: endSession() kiểm tra app đang mở và cờ deferToOtherApp; chỉ bringToFront khi cửa sổ trước là Home/launcher/MQTV.",
