@@ -4,7 +4,7 @@
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.17.apk",
   "notes": "Bản 2.52.17",
   "size": 7786082,
-  "sha256": "e71662e7d8c41c6cd25c074afc776f35f36ebb879fb84f7c5246a9df89c17189",
+  "sha256": "0e42f30528dec0c6d7ad9957f5b192555349aaf39dbda4a51ef802f6da15791f",
   "changelog": [
     "Sửa lỗi voice sau mỗi lần cập nhật trên TX5/Android 6: hệ thống giữ dịch vụ trong danh sách Trợ năng nhưng không bind lại (hoặc bind vào kết nối cũ) → voice im lặng dù Cài đặt vẫn hiện “đang bật”.",
     "Tự tắt/bật lại accessibility_enabled (đúng thao tác người dùng vẫn làm tay) ở lần mở app đầu tiên sau khi lastUpdateTime đổi; kiểm tra CONNECTED sau ~1,8 s, chống chạy trùng, rate-limit 5 phút, không tự bật nếu người dùng đã tắt.",
