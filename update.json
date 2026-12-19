@@ -3,8 +3,8 @@
   "versionName": "2.52.18",
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.18.apk",
   "notes": "Bản 2.52.18",
-  "size": 7786335,
-  "sha256": "5358a184cb811c0d92dd7894a5e00de3ef25433e1bccf35081ac96ee83de7f70",
+  "size": 7786325,
+  "sha256": "5c04872d8f57231081d6cf8f3cbc5266cd68415691d73b3e1f496873f2f58157",
   "changelog": [
     "Sửa mục “Giao diện màn hình chính” bị ẩn trên TV: trước đây nhận diện điện thoại bằng smallestScreenWidthDp < 600, nhưng TV 1080p báo 540dp nên bị nhầm là điện thoại. Nay dùng !tvMode && touchscreen giống HomeActivity/PlayerActivity → TV/box hiện lại mục Cổ điển / Google TV / iOS; điện thoại vẫn ẩn như cũ.",
     "Thêm log settings: isPhone=… uiSw=… tv=… để chẩn đoán.",
