@@ -1,15 +1,16 @@
 {
-  "versionCode": 381,
-  "versionName": "2.52.18",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.18.apk",
-  "notes": "Bản 2.52.18",
-  "size": 7786325,
-  "sha256": "23b9d742fa20f60fefdbea8846c01a4134ef08cfc8f075fdf31c8616efb02e10",
+  "versionCode": 382,
+  "versionName": "2.52.19",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.19.apk",
+  "notes": "Bản 2.52.19",
+  "size": 7786348,
+  "sha256": "54e62e209a5544d2a200c8b1d1aff46d712f9ae56accf139b0983f82d4639f9b",
   "changelog": [
-    "Sửa mục “Giao diện màn hình chính” bị ẩn trên TV: trước đây nhận diện điện thoại bằng smallestScreenWidthDp < 600, nhưng TV 1080p báo 540dp nên bị nhầm là điện thoại. Nay dùng !tvMode && touchscreen giống HomeActivity/PlayerActivity → TV/box hiện lại mục Cổ điển / Google TV / iOS; điện thoại vẫn ẩn như cũ.",
-    "Thêm log settings: isPhone=… uiSw=… tv=… để chẩn đoán.",
-    "Kiểm chứng TX5 (Android 6.0.1, 960×540dp): isPhone=false uiSw=540 tv=true; mục Giao diện màn hình chính hiện đủ 3 lựa chọn.",
-    "Phiên bản 2.52.18 (381) — tag v2.52.18-stable."
+    "Hiện lại mục “Giao diện màn hình chính” trên điện thoại: trước đây (từ 2.22.3) điện thoại bị ép chỉ Cổ điển và ẩn ô chọn; nay chọn được Cổ điển / Google TV / iOS trên cả TV và điện thoại.",
+    "HomeActivity dùng đúng giao diện đã chọn trên điện thoại (layout activity_home_ios_ph / activity_home_google_ph); Cổ điển trên điện thoại vẫn giữ hàng kênh như cũ.",
+    "Store.homeUi() mặc định theo thiết bị khi chưa từng chọn: điện thoại → Cổ điển, TV/box → Google TV.",
+    "Kiểm chứng TX5 giả lập điện thoại (-e phone 1): ui=ios và ui=google hiển thị đúng layout, 0 FATAL.",
+    "Phiên bản 2.52.19 (382) — tag v2.52.19-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
