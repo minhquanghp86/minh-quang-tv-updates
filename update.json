@@ -4,7 +4,7 @@
   "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.19.apk",
   "notes": "Bản 2.52.19",
   "size": 7786348,
-  "sha256": "54e62e209a5544d2a200c8b1d1aff46d712f9ae56accf139b0983f82d4639f9b",
+  "sha256": "b5daf4cc3d97dc49fc941d00c71381721834c830f5e9aff58f430051dbaf518b",
   "changelog": [
     "Hiện lại mục “Giao diện màn hình chính” trên điện thoại: trước đây (từ 2.22.3) điện thoại bị ép chỉ Cổ điển và ẩn ô chọn; nay chọn được Cổ điển / Google TV / iOS trên cả TV và điện thoại.",
     "HomeActivity dùng đúng giao diện đã chọn trên điện thoại (layout activity_home_ios_ph / activity_home_google_ph); Cổ điển trên điện thoại vẫn giữ hàng kênh như cũ.",
