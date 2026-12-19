@@ -1,18 +1,15 @@
 {
-  "versionCode": 380,
-  "versionName": "2.52.17",
-  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.17.apk",
-  "notes": "Bản 2.52.17",
-  "size": 7786082,
-  "sha256": "0e42f30528dec0c6d7ad9957f5b192555349aaf39dbda4a51ef802f6da15791f",
+  "versionCode": 381,
+  "versionName": "2.52.18",
+  "apkUrl": "https://raw.githubusercontent.com/minhquanghp86/minh-quang-tv-updates/main/minh-quang-tv-2.52.18.apk",
+  "notes": "Bản 2.52.18",
+  "size": 7786335,
+  "sha256": "5358a184cb811c0d92dd7894a5e00de3ef25433e1bccf35081ac96ee83de7f70",
   "changelog": [
-    "Sửa lỗi voice sau mỗi lần cập nhật trên TX5/Android 6: hệ thống giữ dịch vụ trong danh sách Trợ năng nhưng không bind lại (hoặc bind vào kết nối cũ) → voice im lặng dù Cài đặt vẫn hiện “đang bật”.",
-    "Tự tắt/bật lại accessibility_enabled (đúng thao tác người dùng vẫn làm tay) ở lần mở app đầu tiên sau khi lastUpdateTime đổi; kiểm tra CONNECTED sau ~1,8 s, chống chạy trùng, rate-limit 5 phút, không tự bật nếu người dùng đã tắt.",
-    "Khi trạng thái là ENABLED_NOT_CONNECTED, Player/Home/Cài đặt tự sửa trước rồi mới nhắc; không hiện hộp thoại sai trong lúc rebind.",
-    "Chỉ chạy khi có WRITE_SECURE_SETTINGS (TX5 đã cấp granted=true); máy khác giữ hướng dẫn bật tay.",
-    "Chẩn đoán ADB: am start -n vmt.tv.iptv/.MainActivity --ez repairA11y true.",
-    "Kiểm chứng TX5: cài đè → log a11y repair … kết nối lại=OK; “vtv1” phát 403 ms; “karaoke bolero” mở MQ Jukebox; mở lại app không sửa lặp; 0 FATAL.",
-    "Phiên bản 2.52.17 (380)."
+    "Sửa mục “Giao diện màn hình chính” bị ẩn trên TV: trước đây nhận diện điện thoại bằng smallestScreenWidthDp < 600, nhưng TV 1080p báo 540dp nên bị nhầm là điện thoại. Nay dùng !tvMode && touchscreen giống HomeActivity/PlayerActivity → TV/box hiện lại mục Cổ điển / Google TV / iOS; điện thoại vẫn ẩn như cũ.",
+    "Thêm log settings: isPhone=… uiSw=… tv=… để chẩn đoán.",
+    "Kiểm chứng TX5 (Android 6.0.1, 960×540dp): isPhone=false uiSw=540 tv=true; mục Giao diện màn hình chính hiện đủ 3 lựa chọn.",
+    "Phiên bản 2.52.18 (381) — tag v2.52.18-stable."
   ],
   "changelogUrl": "https://minhquanghp86.github.io/minh-quang-tv-updates/"
 }
